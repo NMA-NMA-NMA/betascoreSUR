@@ -1,0 +1,35 @@
+Package: betascoreSUR
+Type: Package
+Title: Robust Rao's Score Tests for the Correlation of the Errors in Seemingly Unrelated Regressions
+Version: 0.1.0
+Authors@R: person(given = "Nirian", family = "Martin",
+                  role = c("aut", "cre"), email = "nimartin@ucm.es")
+Description: Rao's beta-score test of uncorrelatedness of the errors of a
+    multivariate regression model and of a seemingly unrelated regressions
+    model, built on the restricted minimum density power divergence
+    estimators and corrected so that it keeps its asymptotic size over the
+    whole family of elliptical distributions of the errors. The restricted
+    estimator of the regression coefficients is a weighted least squares
+    estimator with one weight for each observation. The tuning parameter
+    beta >= 0 balances robustness and efficiency, the value beta = 0 giving
+    the Lagrange multiplier test of diagonality of Breusch and Pagan (1980)
+    <doi:10.2307/2297111>, and it can be chosen in closed form from the loss
+    of efficiency under normality which is tolerated. The package also gives
+    the gross error sensitivity of the test, a preliminary screening of the
+    regressors against bad leverage points, the classical diagnostics of each
+    equation together with the weights of the restricted fit, and, for
+    comparison, the heteroscedasticity robust test of Halunga, Orme and
+    Yamagata (2017) <doi:10.1016/j.jeconom.2016.12.005>. It extends to
+    regression the tests of the packages 'betascoreCor' of Martin and Almaraz
+    (2026, arXiv:2012.14238v3) <doi:10.48550/arXiv.2012.14238> and
+    'betascoreCorEllip' of Martin and Marin (2026, arXiv:2612.12504v1)
+    <doi:10.48550/arXiv.2612.12504>.
+License: GPL-3
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports: stats, graphics, MASS
+Suggests: testthat (>= 3.0.0), AER, openintro
+URL: https://github.com/NMA-NMA-NMA/betascoreSUR
+BugReports: https://github.com/NMA-NMA-NMA/betascoreSUR/issues
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1

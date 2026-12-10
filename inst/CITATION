@@ -1,0 +1,21 @@
+bibentry(
+  bibtype = "Unpublished",
+  key     = "martin2026raosur",
+  title   = "Robust Rao's score tests for the correlation of the errors in seemingly unrelated regressions",
+  author  = person(given = "Nirian", family = "Martin"),
+  year    = "2026",
+  note    = "Preprint",
+  header  = "To cite betascoreSUR in publications use:"
+)
+
+bibentry(
+  bibtype = "Misc",
+  key     = "martin2026raocorellip",
+  title   = "Robust Rao's score tests on correlation matrices under elliptical distributions",
+  author  = c(person(given = "Nirian", family = "Martin"),
+              person(given = "J. Miguel", family = "Marin")),
+  year    = "2026",
+  note    = "arXiv:2612.12504v1",
+  doi     = "10.48550/arXiv.2612.12504",
+  url     = "https://arxiv.org/abs/2612.12504v1"
+)
