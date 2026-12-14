@@ -1,7 +1,7 @@
 Package: betascoreSUR
 Type: Package
 Title: Robust Rao's Score Tests for the Correlation of the Errors in Seemingly Unrelated Regressions
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: person(given = "Nirian", family = "Martin",
                   role = c("aut", "cre"), email = "nimartin@ucm.es")
 Description: Rao's beta-score test of uncorrelatedness of the errors of a
@@ -24,6 +24,8 @@ Description: Rao's beta-score test of uncorrelatedness of the errors of a
     (2026, arXiv:2012.14238v3) <doi:10.48550/arXiv.2012.14238> and
     'betascoreCorEllip' of Martin and Marin (2026, arXiv:2612.12504v1)
     <doi:10.48550/arXiv.2612.12504>.
+    The methodology is described in Martin (2026, arXiv:2612.17820v1)
+    <doi:10.48550/arXiv.2612.17820>.
 License: GPL-3
 Encoding: UTF-8
 Depends: R (>= 4.0.0)

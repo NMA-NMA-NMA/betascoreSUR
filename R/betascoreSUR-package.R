@@ -37,7 +37,7 @@
 #' of Economic Studies} 47, 239-253.
 #'
 #' Martin, N. (2026). Robust Rao's score tests for the correlation of the
-#' errors in seemingly unrelated regressions. Preprint.
+#' errors in seemingly unrelated regressions. arXiv:2612.17820v1. \url{https://arxiv.org/abs/2612.17820v1}
 #'
 #' Martin, N. and Almaraz, E. (2026). Rao's score tests on correlation
 #' matrices. arXiv:2012.14238v3. \url{https://arxiv.org/abs/2012.14238v3}

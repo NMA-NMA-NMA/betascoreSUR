@@ -1,10 +1,12 @@
 bibentry(
-  bibtype = "Unpublished",
+  bibtype = "Misc",
   key     = "martin2026raosur",
   title   = "Robust Rao's score tests for the correlation of the errors in seemingly unrelated regressions",
   author  = person(given = "Nirian", family = "Martin"),
   year    = "2026",
-  note    = "Preprint",
+  note    = "arXiv:2612.17820v1",
+  doi     = "10.48550/arXiv.2612.17820",
+  url     = "https://arxiv.org/abs/2612.17820v1",
   header  = "To cite betascoreSUR in publications use:"
 )
 

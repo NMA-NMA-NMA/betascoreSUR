@@ -85,7 +85,7 @@ surtest(Y, X, delta = 0.10)       # beta chosen from the loss of efficiency
 }
 \references{
 Martin, N. (2026). Robust Rao's score tests for the correlation of the
-errors in seemingly unrelated regressions. Preprint.
+errors in seemingly unrelated regressions. arXiv:2612.17820v1. \url{https://arxiv.org/abs/2612.17820v1}
 
 Martin, N. and Marin, J. M. (2026). Robust Rao's score tests on correlation
 matrices under elliptical distributions. arXiv:2612.12504v1.
